@@ -1,6 +1,6 @@
 {
   "state": "HOLD",
-  "updated": 1796130773.4280007,
+  "updated": 1796130923.4753044,
   "controller_pid": 2008,
   "watchdog_pid": 2010,
   "current": null,
@@ -20,5 +20,5 @@
   "new_gpu_jobs_started": 0,
   "soft_budget_hours": 48,
   "stop_at_budget": false,
-  "elapsed_seconds": 1140944.4770457745
+  "elapsed_seconds": 1141094.5243880749
 }
