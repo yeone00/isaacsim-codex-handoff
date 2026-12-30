@@ -1,5 +1,5 @@
 {
-  "updated": 1798626581.5364444,
+  "updated": 1798626885.7322655,
   "current_version": "C-V02",
   "physical_motion_authorized": false,
   "files": {
@@ -19,10 +19,10 @@
       }
     },
     "watchdog_status.json": {
-      "sha256": "c50b0e7773e1901b23ce6915f6950fc67e378b1492c42039757497a60ab64df3",
+      "sha256": "6bf2081466569c55055085625fded8ba99670b177f65ecd80100dcf2a8f748f2",
       "content": {
         "pid": 2025,
-        "updated": 1798626558.7601438,
+        "updated": 1798626862.461328,
         "pipeline": {
           "state": "HOLD_PHYSICAL_STAGES",
           "stage": "APPROVED_STATIC_STAGES_COMPLETED",
@@ -59,7 +59,7 @@
           "physical_motion": false
         },
         "GPU": "0, 1112, 32607",
-        "free_disk_bytes": 8671584256,
+        "free_disk_bytes": 8671043584,
         "ntfy_pending": 0,
         "physical_motion": false,
         "warnings": [
